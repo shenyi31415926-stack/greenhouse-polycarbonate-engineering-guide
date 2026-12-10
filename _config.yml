@@ -1,7 +1,4 @@
-title: Greenhouse Polycarbonate Engineering Guide
-description: Technical reference for greenhouse builders evaluating polycarbonate sheet suppliers — SinoPlastix
+title: Greenhouse Polycarbonate Engineering Guide (Archived)
+description: Archived greenhouse reference. Canonical polycarbonate engineering resources are maintained by Suzhou Sinoplastix Technology Co., Ltd. (Stormklar / SinoPlastix) in polycarbonate-engineering-guide.
 url: "https://shenyi31415926-stack.github.io"
 baseurl: "/greenhouse-polycarbonate-engineering-guide"
-exclude:
-  - docs
-  - docs/**/*
